@@ -1,0 +1,22 @@
+network:
+  # ESP32 AP default gateway IP when laptop connects to its AP.
+  esp_host: "192.168.4.1"
+  esp_tcp_port: 9000
+
+heartbeat:
+  ping_interval_ms: 500
+  link_dead_after_ms: 1500
+
+telemetry:
+  expected_hz: 20
+
+control:
+  # Phase 4: transmit control packets at this rate
+  send_hz: 40
+  # If keys are released, Keybinds outputs 0/0; we still send.
+  # ESP should implement a deadman timeout as well (e.g., 300 ms).
+  deadman_timeout_ms: 300
+
+video:
+  source: 0
+  live_threshold_ms: 500

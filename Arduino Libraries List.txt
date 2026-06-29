@@ -1,0 +1,18 @@
+For DHT:
+- DHT sensor library by Adafruit
+- Adafruit Unified Sensor by Adafruit
+For DS18B20P
+- DallasTemperature by Miles Burton
+- OneWire by Jim Studt
+For flame sensor:
+N/A
+For AMG8833:
+- Adafruit AMG88xx Library by Adafruit
+
+For ESP32:
+- Async TCP by ESP32Async
+- ESP Async WebServer by ESP32Async
+
+
+
+Note: For ESP32 programming need board library under "Board Manager". esp32 by Espressif Systems
